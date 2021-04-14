@@ -5,15 +5,17 @@ The idea behind this is to build a chronological picture of how we all came toge
 
 ## EverQuest - 1999 - Innorruk Server
 
-### Oakmers Minnions
-  Pidan (Larry Kreier)
-  Eildadare (Susan Matuzek)
-  Oakmer (Roy Haehnal)
-  Kharrak (David Griffan)
-  Steffan (Brett Cutshall)
-  Denithor (Rob Haehnel)
+**Oakmers Minnions**
 
-Joined  
+    Pidan (Larry Kreier)
+    Eildadare (Susan Matuzek)
+    Oakmer (Roy Haehnal)
+    Kharrak (David Griffan)
+    Steffan (Brett Cutshall)
+    Denithor (Rob Haehnel)
+
+
+Guilds Joined Joined  
 	Shadow Stalkers of Norath
 	Legends of the Realm (Legends)
 
